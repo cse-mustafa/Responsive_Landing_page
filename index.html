@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic HTML setup. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Landing Page - TechME App (Pure CSS)</title>
+    <!-- Use Inter font for clean look. -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar start -->
+    <header class="header">
+        <nav class="container">
+            <div class="nav-content">
+                <!-- Brand logo -->
+                <div class="logo">
+                    TechME
+                </div>
+
+                <!-- Desktop links (Hidden on mobile) -->
+                <div class="desktop-menu">
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <!-- Desktop CTA -->
+                <div class="desktop-cta">
+                    <a href="#cta" class="btn btn-primary">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Mobile toggle button -->
+                <button id="mobile-menu-button" class="mobile-menu-btn">
+                    <!-- Hamburger SVG icon -->
+                    <svg class="w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile dropdown -->
+        <div id="mobile-menu" class="mobile-menu-dropdown container">
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+            <a href="#cta" class="mobile-cta-btn btn btn-primary">
+                Get Started
+            </a>
+        </div>
+    </header>
+
+    <!-- Main content starts here -->
+    <main>
+        <!-- Hero Section (My main section, haan!) -->
+        <section class="hero-section" id="hero">
+            <div class="container">
+                <h1 class="hero-title">
+                    <span class="">Launch Your Vision</span> with TechME
+                </h1>
+                <p class="hero-subtitle">
+                    The simplest, most powerful platform to bring your ideas to life. No coding required, just pure innovation.
+                </p>
+                <div>
+                    <!-- Primary Button -->
+                    <a href="#cta" class="btn btn-primary">
+                        Start Free Trial
+                    </a>
+                    <!-- Secondary Button -->
+                    <a href="#features" class="btn btn-secondary">
+                        See Features
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section (Responsive grid, wow!) -->
+        <section class="features-section" id="features">
+            <div class="container">
+                <h2 class="section-title">
+                    Why Choose Us?
+                </h2>
+                <p class="section-subtitle">
+                    Features designed for real developers (like me!).
+                </p>
+
+                <!-- Grid layout -->
+                <div class="features-grid">
+
+                    <!-- Feature 1 Card -->
+                    <div class="feature-card">
+                        <!-- Icon SVG -->
+                        <div class="feature-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3>Lightning Fast</h3>
+                        <p>
+                            Our platform loads instantly, giving your users a seamless experience. Super speed, just like my internet!
+                        </p>
+                    </div>
+
+                    <!-- Feature 2 Card -->
+                    <div class="feature-card">
+                        <!-- Icon SVG -->
+                        <div class="feature-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L15 17M9.75 7L15 7M15 12L9.75 12"></path></svg>
+                        </div>
+                        <h3>Easy to Deploy</h3>
+                        <p>
+                            Push your code live in minutes, not hours. Simple deployment is the key to success.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3 Card -->
+                    <div class="feature-card">
+                        <!-- Icon SVG -->
+                        <div class="feature-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3-.895-3-2 1.343-2 3-2z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12c0 4.418-4.03 8-9 8s-9-3.582-9-8 4.03-8 9-8 9 3.582 9 8z"></path></svg>
+                        </div>
+                        <h3>Secure & Reliable</h3>
+                        <p>
+                            Rest easy knowing your data is protected with enterprise-grade security. *Tension nahi lene ka!*
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Pricing Placeholder -->
+        <section id="pricing" class="container" style="padding: 2rem 0; text-align: center;">
+            <p style="color: #4f46e5;">[Pricing section content would go here, but for now just an anchor]</p>
+        </section>
+        
+        <!-- About Placeholder -->
+        <section id="about" class="container" style="padding: 2rem 0; text-align: center;">
+            <p style="color: #4f46e5;">[About Us section content would go here, but for now just an anchor]</p>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section" id="cta">
+            <div class="container">
+                <h2>
+                    Ready to Build Something Awesome?
+                </h2>
+                <p>
+                    Join thousands of developers launching their dreams today.
+                </p>
+                <a href="#" class="btn btn-light">
+                    Get Started Free!
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container" style="text-align: center;">
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="mailto:contact@techme.com" id="contact">Support</a>
+            </div>
+            <p class="copyright">
+                &copy; <Span id="dynamic_year">2025</Span> TechME. All rights reserved. Made with ❤️ by a newbie dev!
+            </p>
+        </div>
+    </footer>
+
+    <!-- JS for Mobile Menu Toggle -->
+    <script src="./index.js">
+        
+    </script>
+</body>
+</html>
